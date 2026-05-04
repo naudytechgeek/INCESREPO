@@ -1,0 +1,99 @@
+/* Tema oscuro/azul para componentes específicos */
+.theme-dark {
+  background-color: var(--azul-oscuro);
+  color: white;
+}
+
+.theme-dark .card {
+  background-color: var(--azul-medio);
+  color: white;
+  border-color: rgba(255,255,255,0.1);
+}
+
+.theme-dark .form-control {
+  background-color: rgba(255,255,255,0.1);
+  border-color: rgba(255,255,255,0.2);
+  color: white;
+}
+
+.theme-dark .form-control::placeholder {
+  color: rgba(255,255,255,0.6);
+}
+
+.theme-dark .form-group label {
+  color: white;
+}
+
+/* Estilos para el logo */
+.logo-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo-img {
+  max-height: 50px;
+  width: auto;
+}
+
+.logo-text {
+  font-size: 20px;
+  font-weight: bold;
+  color: white;
+}
+
+/* Upload logo */
+.upload-logo-container {
+  background-color: var(--blanco-hueso);
+  border: 2px dashed var(--azul-oscuro);
+  border-radius: 8px;
+  padding: 20px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.upload-logo-container:hover {
+  background-color: var(--blanco-hueso-oscuro);
+}
+
+/* Chat y fotos reales */
+.chat-container {
+  background-color: white;
+  border-radius: 8px;
+  padding: 20px;
+  height: 400px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.message {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.message-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.message-content {
+  background-color: var(--blanco-hueso);
+  padding: 10px 15px;
+  border-radius: 18px;
+  max-width: 70%;
+}
+
+.message-own {
+  flex-direction: row-reverse;
+}
+
+.message-own .message-content {
+  background-color: var(--azul-oscuro);
+  color: white;
+}
